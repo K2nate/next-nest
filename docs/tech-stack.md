@@ -10,15 +10,16 @@
 
 ## Frontend (apps/web)
 
-### Build Tools
-- **Vite** - Next generation frontend tooling
-
-### UI Framework
+### Framework
+- **Next.js** - The React Framework for the Web
 - **React** - JavaScript library for building user interfaces
 - **React DOM** - React package for working with the DOM
 
+### Styling
+- **Tailwind CSS** - A utility-first CSS framework
+
 ### Compiler
-- **SWC** - Rust-based platform for the Web (via @vitejs/plugin-react-swc)
+- **Turbopack** - Rust-based incremental bundler for Next.js
 
 ### Language
 - **TypeScript** - JavaScript with syntax for types
@@ -26,11 +27,12 @@
 ## Backend (apps/api)
 
 ### Framework
-- **Hono** - Small, simple, and fast web framework
+- **NestJS** - A progressive Node.js framework for building efficient, reliable and scalable server-side applications
+- **Express** - Fast, unopinionated, minimalist web framework (via @nestjs/platform-express)
 
-### Runtime Platform
-- **Cloudflare Workers** - Serverless execution environment
-- **Wrangler** - CLI tool for building with Cloudflare Workers
+### Core Libraries
+- **RxJS** - Reactive Extensions Library for JavaScript
+- **Reflect-metadata** - Metadata Reflection API
 
 ### Language
 - **TypeScript** - JavaScript with syntax for types
@@ -38,21 +40,28 @@
 ## Testing
 
 ### Test Framework
-- **Vitest** - Next generation testing framework
+- **Vitest** - Next generation testing framework (Frontend)
+- **Jest** - JavaScript testing framework (Backend)
+- **Supertest** - HTTP assertion library for testing Node.js HTTP servers
 
 ### Test Environment
-- **jsdom** - JavaScript implementation of the WHATWG DOM and HTML standards
+- **jsdom** - JavaScript implementation of the WHATWG DOM and HTML standards (Frontend)
+- **Node.js** - JavaScript runtime environment (Backend)
 
 ### Coverage
-- **Istanbul** - JavaScript code coverage tool (via @vitest/coverage-istanbul)
+- **Istanbul** - JavaScript code coverage tool (via @vitest/coverage-istanbul for Frontend, built-in for Jest in Backend)
 
-### Coverage Reporting
-- **nyc** - Istanbul's command line interface
+### Test Configuration
+- **ts-jest** - TypeScript preprocessor for Jest
 
 ## Development Tools
 
+### CLI Tools
+- **NestJS CLI** - Command line interface for NestJS (@nestjs/cli)
+
 ### Code Quality
 - **Biome** - One toolchain for web projects (formatter and linter)
+- **TypeScript ESLint** - TypeScript support for ESLint (Backend)
 
 ### Git Hooks
 - **Husky** - Modern native git hooks
