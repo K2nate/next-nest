@@ -41,6 +41,7 @@
       }
     }
   },
+  "forwardPorts": [3000, 3001],
   "remoteUser": "node",
   "mounts": [
     "source=claude-code-bashhistory-${devcontainerId},target=/commandhistory,type=volume",
